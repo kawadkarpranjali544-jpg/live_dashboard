@@ -999,3 +999,4 @@ Timestamp,RTCM_Message_ID,Description,Count,Message_Length,Status
 2026-12-24 09:33:31.319,1046,Galileo I/NAV Ephemeris,71,69,TARGET
 2026-12-24 09:33:31.319,1046,Galileo I/NAV Ephemeris,72,69,TARGET
 2026-12-24 09:34:04.370,1029,Unicode Text String,8,28,TARGET
+2026-12-24 09:35:00.370,1029,Unicode Text String,9,28,TARGET
