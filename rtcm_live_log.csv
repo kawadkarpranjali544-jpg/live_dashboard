@@ -1,5 +1,4 @@
 Timestamp,RTCM_Message_ID,Description,Count,Message_Length,Status
-2026-12-23 22:21:45.416,1042,BeiDou Satellite Ephemeris,959,70,TARGET
 2026-12-23 22:21:45.417,1042,BeiDou Satellite Ephemeris,960,70,TARGET
 2026-12-23 22:21:45.417,1042,BeiDou Satellite Ephemeris,961,70,TARGET
 2026-12-23 22:21:45.417,1042,BeiDou Satellite Ephemeris,962,70,TARGET
@@ -999,3 +998,4 @@ Timestamp,RTCM_Message_ID,Description,Count,Message_Length,Status
 2026-12-24 09:33:31.319,1046,Galileo I/NAV Ephemeris,70,69,TARGET
 2026-12-24 09:33:31.319,1046,Galileo I/NAV Ephemeris,71,69,TARGET
 2026-12-24 09:33:31.319,1046,Galileo I/NAV Ephemeris,72,69,TARGET
+2026-12-24 09:34:04.370,1029,Unicode Text String,8,28,TARGET
